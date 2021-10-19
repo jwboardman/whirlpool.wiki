@@ -5,6 +5,8 @@ Oct 19, 2021
 I spent a lot of time recently updating the codebase to use the latest versions of Netty and Kafka. I also added a React frontend.
 
 ## Highlights
+- updated to Netty 5.0.0-alpha2
+- updated to Kafka 3.0.0
 - fixed all thread leaks
 - fixed all memory leaks
 - fixed cleanup when client disconnects
