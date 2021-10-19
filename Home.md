@@ -12,4 +12,5 @@ I spent a lot of time recently updating the codebase to use the latest versions 
 - fixed cleanup when client disconnects
 - fixed thread factories being recreated all the time
 - added refresh command to services
+- rewrote stock and weather services to work without Yahoo's removed APIs
 - added a React website that uses Websockets, handles server going down, auto-login with cookie, all Functional components, Hooks, etc.
